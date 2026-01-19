@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faceit Analyser - Player Stats and Performance Tracker</title>
+    <meta name="description" content="Faceit Analyser is a powerful online tool to check FACEIT player stats, match history, and performance metrics for CS2 and other competitive games.">
+    <meta name="keywords" content="Faceit analyser, Faceit stats checker, Faceit player analysis, CS2 Faceit stats, Faceit ELO checker">
+    
+    <!-- Favicon Link -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --bg-color: #121212;         
+            --card-bg: #1f1f1f;          
+            --primary-orange: #ff5500;   
+            --text-main: #e0e0e0;        
+            --text-heading: #ffffff;     
+            --border-color: #333333;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Links Styling */
+        a {
+            color: var(--primary-orange);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #ff7733;
+            text-decoration: underline;
+        }
+
+        /* Header Styling */
+        header {
+            background-color: var(--card-bg);
+            padding: 20px 0; 
+            border-bottom: 3px solid var(--primary-orange);
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+
+        /* Logo Styling - Centered with Orange Background */
+        .logo-img {
+            height: 60px; 
+            width: auto;
+            background-color: #F04F00; /* Orange Background */
+            padding: 10px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 10px rgba(240, 79, 0, 0.4); 
+        }
+
+        /* Main Content Styling */
+        main {
+            flex: 1;
+            width: 100%;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .content-wrapper {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            color: var(--text-heading);
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 28px;
+            border-bottom: 2px solid var(--primary-orange);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        h2 {
+            font-size: 22px;
+            border-left: 4px solid var(--primary-orange);
+            padding-left: 10px;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #cccccc;
+            margin-top: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #b0b0b0;
+        }
+
+        /* Lists Styling */
+        ul, ol {
+            margin-bottom: 20px;
+            margin-left: 20px;
+            color: #b0b0b0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #ffffff;
+        }
+
+        /* Footer Styling */
+        footer {
+            background-color: var(--card-bg);
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            margin-top: auto;
+            font-size: 14px;
+            color: #888;
+        }
+
+        @media (max-width: 600px) {
+            .content-wrapper { padding: 20px; }
+            h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="header-container">
+            <!-- Logo Centered with Orange Background -->
+            <img src="logo.png" alt="Faceit Analyser Logo" class="logo-img">
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main>
+        <article class="content-wrapper">
+
+            <h1>Faceit Analyser: Ultimate Tool for FACEIT Player Stats</h1>
+
+            <!-- LINK 1: First Paragraph -->
+            <p>
+                For competitive gamers looking to track and analyze their gameplay, <a href="https://faceitanalyser.net/">https://faceitanalyser.net/</a> offers an all-in-one solution. It provides detailed statistics, match history, and performance metrics for players on the FACEIT platform, especially for popular games like CS2 and CS:GO.
+            </p>
+
+            <h2>Key Features of Faceit Analyser</h2>
+            <ul>
+                <li><strong>Player Search:</strong> Simply enter a Steam ID or FACEIT profile URL, and you can instantly view a player’s statistics.</li>
+                <li><strong>Comprehensive Stats:</strong> Access kill/death ratios, win rates, headshot percentages, weapon stats, and other essential metrics.</li>
+                <li><strong>Match History:</strong> Review previous matches, scores, and performance trends to understand strengths and weaknesses.</li>
+                <li><strong>ELO Ranking:</strong> Check a player’s current competitive skill rating and track progression over time.</li>
+                <li><strong>Comparisons:</strong> Compare players’ stats side by side for better insights and strategy planning.</li>
+            </ul>
+
+            <h2>Why Use Faceit Analyser?</h2>
+            <p>
+                Competitive players, coaches, and teams benefit from using Faceit Analyser for several reasons:
+            </p>
+            <ul>
+                <li>Analyze personal performance and identify areas for improvement.</li>
+                <li>Scout opponents’ strengths and weaknesses to prepare for matches.</li>
+                <li>Monitor ranking and progression in competitive gameplay over time.</li>
+                <li>Make informed decisions on weapon choices and gameplay strategies.</li>
+            </ul>
+
+            <h2>How to Use Faceit Analyser</h2>
+            <ol>
+                <li>Copy the Steam ID or FACEIT profile URL of the player you want to analyze.</li>
+                <li>Visit the Faceit Analyser website and paste the ID or URL in the search box.</li>
+                <li>View detailed stats, match history, and performance graphs instantly.</li>
+            </ol>
+
+            <h2>Supported Games</h2>
+            <p>
+                While Faceit Analyser primarily supports CS2 and CS:GO, it can also display statistics for other competitive games integrated with FACEIT, depending on data availability.
+            </p>
+
+            <h2>Conclusion</h2>
+            <!-- LINK 2: Last Paragraph -->
+            <p>
+                <a href="https://faceitanalyser.net/">https://faceitanalyser.net/</a> is a must-have tool for competitive gamers who want to improve their gameplay, track their stats, and gain a competitive edge. By providing detailed insights and performance metrics, it empowers players and teams to strategize effectively and reach higher levels in the FACEIT platform.
+            </p>
+
+        </article>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Faceit Analyser Guide. All rights reserved.</p>
+        <p>This is a fan-made informational page.</p>
+    </footer>
+
+</body>
+</html>
